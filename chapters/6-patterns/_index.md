@@ -21,16 +21,16 @@ Patterns are solutions that keep showing up. They're not prescriptions—they're
 
 | Pattern | When to Use | Key Tradeoff |
 |---------|-------------|--------------|
-| [Plan-Build-Review](1-plan-build-review.md) | Complex domains with accumulating expertise | Learning vs. simplicity |
-| [Self-Improving Experts](2-self-improving-experts.md) | Commands that learn from production experience | Maintenance overhead vs. continuous improvement |
-| [Orchestrator](3-orchestrator-pattern.md) | Multi-agent coordination with parallel experts | Power vs. complexity overhead |
-| [Autonomous Loops](4-autonomous-loops.md) | Mechanical tasks with clear completion criteria | Iteration resilience vs. token cost |
-| [Progressive Disclosure](7-progressive-disclosure.md) | Large knowledge bases with tight context budgets | Slight latency vs. dramatic capacity gains |
-| [ReAct Loop](5-react-pattern.md) | General-purpose reasoning + action | Flexibility vs. efficiency |
-| [Human-in-the-Loop](6-human-in-the-loop.md) | High-stakes, uncertain, or preference-sensitive | Safety vs. autonomy |
-| [Expert Swarm](8-expert-swarm-pattern.md) | Multiple independent tasks within single domain requiring consistency | Expertise governance vs. generic orchestration |
-| [Production Multi-Agent Systems](11-production-multi-agent-systems.md) | Running 10+ agents in production with recovery and lifecycle | Operational robustness vs. infrastructure overhead |
-| [The Multi-Agent Landscape](10-multi-agent-landscape.md) | Architectural decision-making across the multi-agent ecosystem | Comprehensive coverage vs. rapid evolution |
+| [Plan-Build-Review](chapters/6-patterns/1-plan-build-review.md) | Complex domains with accumulating expertise | Learning vs. simplicity |
+| [Self-Improving Experts](chapters/6-patterns/2-self-improving-experts.md) | Commands that learn from production experience | Maintenance overhead vs. continuous improvement |
+| [Orchestrator](chapters/6-patterns/3-orchestrator-pattern.md) | Multi-agent coordination with parallel experts | Power vs. complexity overhead |
+| [Autonomous Loops](chapters/6-patterns/4-autonomous-loops.md) | Mechanical tasks with clear completion criteria | Iteration resilience vs. token cost |
+| [Progressive Disclosure](chapters/6-patterns/7-progressive-disclosure.md) | Large knowledge bases with tight context budgets | Slight latency vs. dramatic capacity gains |
+| [ReAct Loop](chapters/6-patterns/5-react-pattern.md) | General-purpose reasoning + action | Flexibility vs. efficiency |
+| [Human-in-the-Loop](chapters/6-patterns/6-human-in-the-loop.md) | High-stakes, uncertain, or preference-sensitive | Safety vs. autonomy |
+| [Expert Swarm](chapters/6-patterns/8-expert-swarm-pattern.md) | Multiple independent tasks within single domain requiring consistency | Expertise governance vs. generic orchestration |
+| [Production Multi-Agent Systems](chapters/6-patterns/11-production-multi-agent-systems.md) | Running 10+ agents in production with recovery and lifecycle | Operational robustness vs. infrastructure overhead |
+| [The Multi-Agent Landscape](chapters/6-patterns/10-multi-agent-landscape.md) | Architectural decision-making across the multi-agent ecosystem | Comprehensive coverage vs. rapid evolution |
 
 *Add more patterns as you identify them*
 
@@ -239,5 +239,4 @@ See also: [Context Management](../4-context/_index.md) for proactive strategies.
 - **To [Context Management](../4-context/_index.md)**: Context strategies support pattern implementation. Progressive disclosure and context isolation are foundational to orchestration.
 - **To [Tool Use](../5-tool-use/_index.md)**: Patterns coordinate tool selection and restrictions. Tool constraints force delegation patterns.
 - **To [Evaluation](../7-practices/2-evaluation.md)**: Patterns require evaluation to verify effectiveness. Self-improving experts need measurement to validate that improvement is happening.
-
 
