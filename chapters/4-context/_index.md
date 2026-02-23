@@ -43,7 +43,7 @@ The difference: deliberate context composition focusing on signal over volume.
 
 This chapter builds from fundamental principles through advanced multi-agent patterns:
 
-### [1. Context Fundamentals](1-context-fundamentals.md)
+### [1. Context Fundamentals](chapters/4-context/1-context-fundamentals.md)
 
 Core principles of context as agent working memory. Covers the capability capacity model (context fill = capability drain), the difference between context and memory, and the "one agent, one task" principle. Establishes the mental model: context is ephemeral, finite, and the single biggest determinant of output quality.
 
@@ -53,7 +53,7 @@ Core principles of context as agent working memory. Covers the capability capaci
 - One agent, one prompt, one task
 - Quality over quantity in context
 
-### [2. Context Management Strategies](2-context-strategies.md)
+### [2. Context Management Strategies](chapters/4-context/2-context-strategies.md)
 
 Practical techniques for handling context limits, compression, and the injection vs. retrieval balance. Introduces frequent intentional compaction—proactive compression at 40-60% capacity to maintain quality, not salvage it. Contrasts with emergency compaction at 95%.
 
@@ -64,7 +64,7 @@ Practical techniques for handling context limits, compression, and the injection
 - Frequent intentional compaction pattern
 - Structured context (markdown, JSON, XML)
 
-### [3. Advanced Context Patterns](3-context-patterns.md)
+### [3. Advanced Context Patterns](chapters/4-context/3-context-patterns.md)
 
 Sophisticated patterns for complex scenarios. Progressive disclosure enables unlimited expertise within fixed context budgets. Context loading treats context as curated payloads, not accumulated logs. The ACE framework challenges assumptions—contexts should grow with learned knowledge in knowledge-intensive domains.
 
@@ -75,7 +75,7 @@ Sophisticated patterns for complex scenarios. Progressive disclosure enables unl
 - Growing playbooks vs. compressed prompts
 - Generator/Reflector/Curator architecture
 
-### [4. Multi-Agent Context](4-multi-agent-context.md)
+### [4. Multi-Agent Context](chapters/4-context/4-multi-agent-context.md)
 
 How context management changes in multi-agent systems. Context isolation keeps orchestrator context clean by having subagents return synthesized summaries, not raw data. Persistent state vs. ephemeral context—the critical distinction for cross-session continuity.
 
@@ -90,13 +90,13 @@ How context management changes in multi-agent systems. Context isolation keeps o
 
 ## When to Read What
 
-**New to context management?** Start with [Context Fundamentals](1-context-fundamentals.md) to understand the core mental model.
+**New to context management?** Start with [Context Fundamentals](chapters/4-context/1-context-fundamentals.md) to understand the core mental model.
 
-**Hitting context limits?** See [Context Management Strategies](2-context-strategies.md) for practical techniques.
+**Hitting context limits?** See [Context Management Strategies](chapters/4-context/2-context-strategies.md) for practical techniques.
 
-**Building sophisticated systems?** Explore [Advanced Context Patterns](3-context-patterns.md) for progressive disclosure, context loading, and ACE.
+**Building sophisticated systems?** Explore [Advanced Context Patterns](chapters/4-context/3-context-patterns.md) for progressive disclosure, context loading, and ACE.
 
-**Working with multiple agents?** Read [Multi-Agent Context](4-multi-agent-context.md) for isolation patterns and persistent state.
+**Working with multiple agents?** Read [Multi-Agent Context](chapters/4-context/4-multi-agent-context.md) for isolation patterns and persistent state.
 
 ---
 

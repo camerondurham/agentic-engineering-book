@@ -21,13 +21,13 @@ Theory gets you started. Practice is where the learning happens.
 
 | Practice | Focus |
 |----------|-------|
-| [Debugging Agents](1-debugging-agents.md) | Finding and fixing what went wrong |
-| [Evaluation](2-evaluation.md) | Measuring agent performance systematically |
-| [Cost and Latency](3-cost-and-latency.md) | Managing the economics and speed of agent systems |
-| [Production Concerns](4-production-concerns.md) | Running agents reliably at scale |
-| [Workflow Coordination](5-workflow-coordination.md) | Structured metadata for agent coordination |
-| [Knowledge Evolution](6-knowledge-evolution.md) | Guidelines for updating knowledge base entries |
-| [Operating Agent Swarms](7-operating-agent-swarms.md) | Running multi-agent systems at production scale |
+| [Debugging Agents](chapters/7-practices/1-debugging-agents.md) | Finding and fixing what went wrong |
+| [Evaluation](chapters/7-practices/2-evaluation.md) | Measuring agent performance systematically |
+| [Cost and Latency](chapters/7-practices/3-cost-and-latency.md) | Managing the economics and speed of agent systems |
+| [Production Concerns](chapters/7-practices/4-production-concerns.md) | Running agents reliably at scale |
+| [Workflow Coordination](chapters/7-practices/5-workflow-coordination.md) | Structured metadata for agent coordination |
+| [Knowledge Evolution](chapters/7-practices/6-knowledge-evolution.md) | Guidelines for updating knowledge base entries |
+| [Operating Agent Swarms](chapters/7-practices/7-operating-agent-swarms.md) | Running multi-agent systems at production scale |
 
 ---
 

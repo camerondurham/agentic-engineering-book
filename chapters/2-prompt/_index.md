@@ -44,7 +44,7 @@ Prompts exist on a spectrum from completely fixed to highly adaptive:
 | Contextual | Pulls from external sources | Knowledge-intensive tasks |
 | Composed | Invokes other prompts | Complex orchestration |
 
-See [Prompt Types](1-prompt-types.md) for the full maturity model.
+See [Prompt Types](chapters/2-prompt/1-prompt-types.md) for the full maturity model.
 
 ### The Prompt-Model Contract
 
@@ -202,8 +202,8 @@ Treat prompts like code:
 - **To [Model](../3-model/_index.md):** Different models require different prompting styles. *[2025-12-10]*: Claude tends to follow instructions literally; adjust verbosity accordingly.
 - **To [Context](../4-context/_index.md):** The prompt defines how context should be used. Without guidance, injected context may be ignored or misinterpreted.
 - **To [Tool Use](../5-tool-use/_index.md):** Tool descriptions are prompts themselves. Poor tool docs lead to misuse regardless of the main prompt quality. Tool restrictions define what agents can do—a form of capability prompting.
-- **To [Prompt Types](1-prompt-types.md):** Understanding prompt maturity levels helps you choose the right complexity for your use case.
-- **To [Prompt Language](3-language.md):** Specific linguistic choices—verb mood, constraint framing, structural delimiters—significantly impact how models interpret and execute prompts.
+- **To [Prompt Types](chapters/2-prompt/1-prompt-types.md):** Understanding prompt maturity levels helps you choose the right complexity for your use case.
+- **To [Prompt Language](chapters/2-prompt/3-language.md):** Specific linguistic choices—verb mood, constraint framing, structural delimiters—significantly impact how models interpret and execute prompts.
 - **To [Claude Code](../9-practitioner-toolkit/1-claude-code.md):** Skills (model-invoked) and slash commands (user-invoked) exemplify the invocation pattern trade-offs in practice.
 
 ---

@@ -21,12 +21,12 @@ Mental models are frameworks for thinking about agentic systems. They're evaluat
 
 | Model | Description |
 |-------|-------------|
-| [Pit of Success](1-pit-of-success.md) | Design systems where the easiest path is also the correct path |
-| [Prompt Maturity Model](2-prompt-maturity-model.md) | Seven levels of prompt sophistication from static to meta-cognitive |
-| [Specs as Source Code](3-specs-as-source-code.md) | Specifications are the primary programming surface in agentic systems |
-| [Context as Code](4-context-as-code.md) | Treat agent knowledge like software, not documents |
-| [Execution Topologies](5-execution-topologies.md) | A measurement framework for understanding and improving agent execution structures |
-| [Design as Bottleneck](6-design-as-bottleneck.md) | When implementation is automated, design becomes the constraint |
+| [Pit of Success](chapters/8-mental-models/1-pit-of-success.md) | Design systems where the easiest path is also the correct path |
+| [Prompt Maturity Model](chapters/8-mental-models/2-prompt-maturity-model.md) | Seven levels of prompt sophistication from static to meta-cognitive |
+| [Specs as Source Code](chapters/8-mental-models/3-specs-as-source-code.md) | Specifications are the primary programming surface in agentic systems |
+| [Context as Code](chapters/8-mental-models/4-context-as-code.md) | Treat agent knowledge like software, not documents |
+| [Execution Topologies](chapters/8-mental-models/5-execution-topologies.md) | A measurement framework for understanding and improving agent execution structures |
+| [Design as Bottleneck](chapters/8-mental-models/6-design-as-bottleneck.md) | When implementation is automated, design becomes the constraint |
 
 
 

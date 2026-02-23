@@ -23,11 +23,11 @@ This chapter explores how agents interact with tools—from design principles to
 
 ### What You'll Learn
 
-1. **[Tool Design](1-tool-design.md)**: Principles for creating well-designed tools that agents can use effectively
-2. **[Tool Selection and Routing](2-tool-selection.md)**: How agents decide which tool to use and what causes selection failures
-3. **[Tool Restrictions and Security](3-tool-restrictions.md)**: Using tool access controls as security boundaries
-4. **[Scaling Tool Use](4-scaling-tools.md)**: Patterns for managing large numbers of tools without overwhelming context
-5. **[Skills and Meta-Tools](5-skills-and-meta-tools.md)**: How skills blur the boundary between tools and prompts
+1. **[Tool Design](chapters/5-tool-use/1-tool-design.md)**: Principles for creating well-designed tools that agents can use effectively
+2. **[Tool Selection and Routing](chapters/5-tool-use/2-tool-selection.md)**: How agents decide which tool to use and what causes selection failures
+3. **[Tool Restrictions and Security](chapters/5-tool-use/3-tool-restrictions.md)**: Using tool access controls as security boundaries
+4. **[Scaling Tool Use](chapters/5-tool-use/4-scaling-tools.md)**: Patterns for managing large numbers of tools without overwhelming context
+5. **[Skills and Meta-Tools](chapters/5-tool-use/5-skills-and-meta-tools.md)**: How skills blur the boundary between tools and prompts
 
 ---
 

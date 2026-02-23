@@ -19,11 +19,11 @@ The model is the engine. Its capabilities and limitations define what's possible
 
 ## Sections
 
-- [Model Selection](1-model-selection.md) — How to choose the right model for agentic tasks
-- [Model Behavior](2-model-behavior.md) — How models behave in agentic contexts—variance, consistency, temperature effects, and behavioral patterns
-- [Model Limitations and Workarounds](3-model-limitations.md) — Common model limitations in agentic contexts and practical workarounds—math, hallucination, context limits, instruction drift, and upgrade breakage
-- [Multi-Model Architectures](4-multi-model-architectures.md) — When and how to use multiple models in agent systems—orchestrator patterns, cascades, routing strategies, and planning versus execution separation
-- [Model Evaluation](5-model-evaluation.md) — How to evaluate models for agentic tasks—metrics, benchmarks, observability, and the compound error problem
+- [Model Selection](chapters/3-model/1-model-selection.md) — How to choose the right model for agentic tasks
+- [Model Behavior](chapters/3-model/2-model-behavior.md) — How models behave in agentic contexts—variance, consistency, temperature effects, and behavioral patterns
+- [Model Limitations and Workarounds](chapters/3-model/3-model-limitations.md) — Common model limitations in agentic contexts and practical workarounds—math, hallucination, context limits, instruction drift, and upgrade breakage
+- [Multi-Model Architectures](chapters/3-model/4-multi-model-architectures.md) — When and how to use multiple models in agent systems—orchestrator patterns, cascades, routing strategies, and planning versus execution separation
+- [Model Evaluation](chapters/3-model/5-model-evaluation.md) — How to evaluate models for agentic tasks—metrics, benchmarks, observability, and the compound error problem
 
 ---
 

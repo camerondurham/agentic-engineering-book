@@ -22,7 +22,7 @@ Everything in agentic engineering flows from four interconnected pillars:
 | [Context](../4-context/_index.md) | What information does the agent access? |
 | [Tool Use](../5-tool-use/_index.md) | What actions can the agent take? |
 
-This framing is adopted from [agenticengineer.com](https://agenticengineer.com)'s "core four." For a more granular hierarchy of intervention points, see the [Twelve Leverage Points](1-twelve-leverage-points.md)—a framework that expands beyond the core four into architecture, workflows, and system-level concerns.
+This framing is adopted from [agenticengineer.com](https://agenticengineer.com)'s "core four." For a more granular hierarchy of intervention points, see the [Twelve Leverage Points](chapters/1-foundations/1-twelve-leverage-points.md)—a framework that expands beyond the core four into architecture, workflows, and system-level concerns.
 
 ---
 
